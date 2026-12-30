@@ -1,2 +1,1 @@
-Welcome to my GitHub profile!
-yes
+Welcome to my GitHub profile! 
